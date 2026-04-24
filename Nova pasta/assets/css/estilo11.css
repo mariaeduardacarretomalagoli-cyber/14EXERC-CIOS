@@ -1,0 +1,63 @@
+* {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    text-decoration: none;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    display: flex;
+}
+
+.lista {
+    display: flex;
+    justify-content: center;
+    background-color: pink;
+    height: 980px;
+    width: 500px;
+}
+
+.lista h3{
+    text-align: center;
+}
+
+.lista ul li {
+    margin: 50px;
+    text-align: center;
+}
+
+.titulo {
+    display: flex;
+    background-color: red;
+    color: white;
+    height: 175;
+    width: 1015;
+    justify-content: flex-end;
+    align-items: flex-end;
+    letter-spacing: 30px;
+
+}
+
+h1{
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 50px;
+}
+
+.parte1{
+    display: flex;
+}
+
+.caixa1{
+    background-color: aqua;
+}
+
+.parte2{
+    display: flex;
+}
+
+.caixa2{
+    background-color: greenyellow;
+}

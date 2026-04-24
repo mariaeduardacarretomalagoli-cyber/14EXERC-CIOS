@@ -1,0 +1,50 @@
+* {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+
+.superior {
+    padding: 40px;
+    display: flex;
+    padding-left: 200px;
+}
+
+.superior h3 {
+    padding-left: 100px;
+    margin-right: 500px;
+}
+
+.quadrados {
+    padding: 30px;
+    padding-left: 200px;
+    display: flex;
+    gap: 40px;
+}
+
+.quadrados1 {
+    background-color: red;
+    padding-left: 50px;
+    padding-right: 50px;
+    padding-top: 10px;
+    padding-bottom: 60px;
+}
+
+.quadrados1 p {
+    color: white;
+}
+
+.quadrados2 {
+    background-color: blue;
+    padding-left: 25px;
+    padding-right: 30px;
+    padding-top: 10px;
+    padding-bottom: 60px;
+}
+
+.quadrados2 p {
+    color: white;
+    padding-left: 55px;
+}

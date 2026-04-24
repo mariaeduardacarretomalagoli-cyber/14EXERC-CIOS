@@ -1,0 +1,49 @@
+* {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+
+body {
+    background-color: rgb(247, 213, 255);
+    font-family: Arial, sans-serif;
+}
+
+h3 {
+    text-align: center;
+    color: black;
+}
+
+h2 {
+    text-align: center;
+    color: plum;
+}
+
+h1 {
+    text-align: center;
+    color: purple;
+}
+
+.img {
+    display: flex;
+    justify-content: space-between;
+}
+
+.img img {
+    width: 35%;
+    height: auto;
+}
+
+.text h3 {
+    margin-top: 20px;
+}
+
+.text h2 {
+    margin-top: 20px;
+}
+
+.text h1 {
+    margin-top: 20px;
+}
